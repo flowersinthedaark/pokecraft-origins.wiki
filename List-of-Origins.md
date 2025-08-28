@@ -1,4 +1,3 @@
-# List of Origins
 An up-to-date list of the current origins, a summary of them, and their ability lists!
 ## **Release 1 (1.19.4+):**<br>
 ### Swirlix
