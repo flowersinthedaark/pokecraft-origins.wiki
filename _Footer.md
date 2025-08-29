@@ -1,0 +1,1 @@
+If you run into any issues PLEASE feel free ping me in the Origins mod discord @flowersinthedaark. My dms are generally off but I will almost **always** respond to a ping there, and I will likely see it a lot quicker than if someone is to open a Github issue
