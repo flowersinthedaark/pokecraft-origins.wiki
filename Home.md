@@ -1,4 +1,4 @@
-**Welcome to the Pokecraft Origins wiki**<br>
+**Welcome to the Pokecraft Origins wiki** [WIP]<br>
 First starting out as a quick week-long project to play Cobblemon/Origins with my friends, it has now become 9 whole origins (and hopefully more)<br>
 <br>
 For details about each origin, click their respective links!<br>
