@@ -1,4 +1,4 @@
-**Welcome to the Pokecraft Origins wiki**<br>
+**Welcome to the Pokecraft Origins wiki** (WIP)<br>
 For details about each origin, click their respective links!<br>
 <br>
 Swirlix<br>
