@@ -1,4 +1,4 @@
-An up-to-date list of the current origins, a summary of them, and their ability lists!
+An up-to-date list of the current origins, a summary of them, and their ability lists as of 1.21.1! No major ability changes have been made, only some minor tweaks that may not be present pre-1.21.1.
 ## **Release 1 (1.19.4+):**<br>
 ### Swirlix
 Swirlix, the cotton candy Pokemon. It eats its own weight in sugar every day. If it doesn't get enough sugar, it becomes incredibly grumpy.
